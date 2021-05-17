@@ -6,8 +6,6 @@ Image, Name               | Demographics                                   |   P
 
 ## User Story / Epic
 
-A a **[type of user]**, I want **[goal]**, so I **[some reason]**
-
 Als eine Vertriebsleiterin, will ich meinen Mitarbeitern die neusten Systeme zur Verfügung stellen, um sie bestmöglich unterstützen zu können.
 
 Als eine Führungskraft mit viel Verantwortung, will ich meine Mitarbeiter bestmöglich ausbilden und weiterbilden, um Probleme zu vermeiden.
