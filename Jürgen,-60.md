@@ -4,3 +4,8 @@ Image, Name               | Demographics                                   |   P
 
 [photo1]:https://images.pexels.com/photos/3781928/pexels-photo-3781928.jpeg?auto=compress&cs=tinysrgb&dpr=3&h=750&w=1260
 
+## User Story / Epic
+
+Als langfristiger Vermittler ohne Technikerfahrung, will ich ein einfaches Tool zur Umsetzung der gesetzlichen Anforderungen, um den jüngeren Kollegen nicht unterlegen zu sein.
+
+Als Vermittler mit viel Berufserfahrung, möchte ich meinen Kunden eine individuelle und schnelle Beratung ermöglichen, um diese weiterhin an mich binden zu können. 
